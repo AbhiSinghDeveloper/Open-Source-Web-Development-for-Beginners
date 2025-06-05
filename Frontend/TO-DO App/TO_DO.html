@@ -4,7 +4,7 @@
   <head>
     <meta charset="utf-8">
     <!-- Somehow I got an error, so I comment the title, just uncomment to show -->
-    <!-- <title>Calculator</title> -->
+    <title>Calculator</title>
 	  <style>
 		  *{
   margin: 0;
@@ -15,11 +15,15 @@
 body{
   font-family: montserrat;
   display: flex;
+  flex-direction: column;
   text-align: center;
   justify-content: center;
   align-items: center;
   min-height: 100vh;
   background: linear-gradient(#9cebfc,#6ae1fb);
+}
+.header{
+  font-family: montserrat;
 }
 .center{
   /* display: none; */
@@ -76,6 +80,10 @@ input#equal{
     <script src="https://code.jquery.com/jquery-3.4.1.js"></script>
   </head>
   <body>
+    <div class="header">
+      <h1>BASIC CALCULATOR</h1>
+    </div>
+    <br>
     <div class="center">
       <form name="forms">
         <input type="text" id="display" name="display" disabled>
