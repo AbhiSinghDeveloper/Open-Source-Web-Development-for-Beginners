@@ -1,9 +1,47 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-	<title></title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Advanced Google Search</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
+  <form class="card" id="google-advanced-search">
+    <h2>Advanced Google Search</h2>
+    <div class="form-group">
+      <input type="text" id="all" name="all" placeholder=" " autocomplete="off"/>
+      <label for="all">All these words</label>
+    </div>
+    <div class="form-group">
+      <input type="text" id="exact" name="exact" placeholder=" " autocomplete="off"/>
+      <label for="exact">Exact phrase</label>
+    </div>
+    <div class="form-group">
+      <input type="text" id="any" name="any" placeholder=" " autocomplete="off"/>
+      <label for="any">Any of these words</label>
+    </div>
+    <div class="form-group">
+      <input type="text" id="none" name="none" placeholder=" " autocomplete="off"/>
+      <label for="none">None of these words</label>
+    </div>
+    <div class="form-group">
+      <input type="text" id="site" name="site" placeholder=" " autocomplete="off"/>
+      <label for="site">Site (example.com)</label>
+    </div>
+    <div class="form-group">
+      <select id="filetype" name="filetype" value="">
+        <option value=""></option>
+        <option value="pdf">PDF</option>
+        <option value="doc">DOC</option>
+        <option value="ppt">PPT</option>
+        <option value="xls">XLS</option>
+        <option value="txt">TXT</option>
+      </select>
+      <label for="filetype">Filetype</label>
+    </div>
+    <button type="submit">Search Google</button>
+  </form>
+  <script src="script.js"></script>
 </body>
 </html>

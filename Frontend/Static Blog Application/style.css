@@ -1,0 +1,113 @@
+:root {
+  --primary: #007aff;
+  --card-bg: #f7f8fa;
+  --input-bg: #fff;
+  --label: #939499;
+  --input-border: #dadadd;
+  --input-focus: var(--primary);
+  --shadow: 0 8px 32px rgba(0,0,0,0.10);
+}
+body {
+  font-family: "SF Pro Display", "Helvetica Neue", Arial, sans-serif;
+  background: #eef0f3;
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.card {
+  background: var(--card-bg);
+  border-radius: 18px;
+  box-shadow: var(--shadow);
+  padding: 42px 32px 26px;
+  max-width: 440px;
+  width: 100%;
+  margin: 36px 8px;
+  border: 1.3px solid #ececf0;
+  display: flex;
+  flex-direction: column;
+}
+h2 {
+  font-weight: 700;
+  margin-bottom: 26px;
+  letter-spacing: 0.01em;
+  color: #18181a;
+  font-size: 1.62rem;
+  text-align: center;
+  margin-top: 2px;
+}
+.form-group {
+  position: relative;
+  margin-bottom: 24px;
+  width: 100%;
+}
+.form-group input,
+.form-group select {
+  width: 100%;
+  padding: 17px 11px 7px 11px;
+  font-size: 1.07rem;
+  border-radius: 11px;
+  background: var(--input-bg);
+  border: 1.2px solid var(--input-border);
+  transition: border-color 0.18s, box-shadow 0.18s;
+  outline: none;
+  color: #232326;
+  box-sizing: border-box;
+  font-family: inherit;
+}
+.form-group input:focus,
+.form-group select:focus {
+  border-color: var(--input-focus);
+  box-shadow: 0 2px 16px rgba(0,122,255,0.06);
+}
+.form-group label {
+  position: absolute;
+  top: 16px;
+  left: 15px;
+  font-size: 1.01rem;
+  color: var(--label);
+  pointer-events: none;
+  background: transparent;
+  transition: top .18s, left .18s, font-size .18s, color .18s, background .18s;
+  padding: 0 2px;
+}
+.form-group input:not(:placeholder-shown) + label,
+.form-group input:focus + label,
+.form-group select:focus + label,
+.form-group select:not([value=""]) + label {
+  top: 4px;
+  left: 10px;
+  font-size: 0.84rem;
+  color: var(--primary);
+  background: var(--input-bg);
+}
+button {
+  background: var(--primary);
+  color: #fff;
+  font-weight: 600;
+  font-size: 1rem;
+  padding: 14px;
+  border: none;
+  border-radius: 11px;
+  cursor: pointer;
+  margin-top: 9px;
+  letter-spacing: 0.012em;
+  box-shadow: 0 2px 16px rgba(0,122,255,0.10);
+  transition: background .13s, box-shadow .13s;
+}
+button:hover, button:focus {
+  background: #005ecb;
+  box-shadow: 0 4px 18px rgba(0,122,255,0.14);
+}
+@media (max-width: 520px) {
+  .card {
+    max-width: 98vw;
+    padding: 24px 6vw 18px;
+    margin: 8px 2px;
+    border-radius: 13px;
+  }
+  h2 {
+    font-size: 1.19rem;
+  }
+}
